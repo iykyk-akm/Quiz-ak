@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Master | Dashboard</title>
+  <link rel="stylesheet" href="a.css">
+</head>
+<body>
+  <header>
+    <h1 id="greeting">Welcome to the Quiz App 🎯</h1>
+    <p>Choose a topic to test your skills!</p>
+  </header>
+
+  <main class="container">
+    <div class="quiz-grid">
+      <div class="category-card" onclick="selectQuiz('Python')">
+        <div class="icon">🐍</div>
+        <h3>Python</h3>
+        <p>15 Questions</p>
+      </div>
+
+      <div class="category-card" onclick="selectQuiz('DSA')">
+        <div class="icon">📊</div>
+        <h3>DSA</h3>
+        <p>20 Questions</p>
+      </div>
+
+      <div class="category-card" onclick="selectQuiz('Web Tech')">
+        <div class="icon">🌐</div>
+        <h3>Web Development</h3>
+        <p>10 Questions</p>
+      </div>
+    </div>
+
+    <div class="action-zone">
+      <button id="startBtn">Quick Start Quiz</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Quiz App | Built by Team Ashwani and bhartesh</p>
+  </footer>
+
+  <script src="a.js"></script>
+</body>
+</html>
